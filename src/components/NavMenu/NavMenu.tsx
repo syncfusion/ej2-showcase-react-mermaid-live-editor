@@ -105,7 +105,7 @@ const NavMenu: React.FC<NavMenuProps> = ({
     <div className="navbar">
       <div className="navbar-left">
         <img style={{ marginRight: '7px', marginBottom:'0.1rem',  filter: theme === 'dark' ? 'brightness(0) invert(1)' : 'none' }} src={mermaidLogoSvg} />
-        <span className="nav-title">Mermaid Live Editor</span>
+        <h1 className="nav-title">React Mermaid Live Editor</h1>
 
         <DropDownButtonComponent items={fileMenuItems} select={handleFileSelect}>
           File
